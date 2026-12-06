@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-09-07T12:30:07.241Z",
+    "generatedAt": "2026-12-06T15:37:37.563Z",
     "currency": "USD",
     "unit": "trillion",
     "version": 2
@@ -133,8 +133,8 @@
       "id": "m2",
       "name": "Broad Money",
       "sub": "M2 — US (live) + EZ + CN + JP (curated)",
-      "valueT": 103.3,
-      "asOf": "2026-09-07",
+      "valueT": 103.6,
+      "asOf": "2026-12-06",
       "source": "US M2 live via FRED (M2SL); EZ/CN/JP curated from ECB/PBoC/BoJ releases",
       "tier": 2,
       "stale": false,
@@ -165,7 +165,7 @@
           87.7,
           92.5,
           97.7,
-          103.3
+          103.6
         ],
         "source": "US M2 (FRED, exact, live) + EZ/CN/JP (ECB/PBoC/BoJ, interpolated between 2015 and current anchor points)"
       }
@@ -174,8 +174,8 @@
       "id": "gold",
       "name": "Gold",
       "sub": "All above-ground gold × spot price",
-      "valueT": 31.087,
-      "asOf": "2026-09-07",
+      "valueT": 26.844,
+      "asOf": "2026-12-06",
       "source": "gold-api.com / WGC",
       "tier": 1,
       "stale": false,
@@ -215,8 +215,8 @@
       "id": "crypto",
       "name": "Crypto",
       "sub": "Total crypto market capitalisation",
-      "valueT": 2.6923,
-      "asOf": "2026-09-07",
+      "valueT": 1.7201,
+      "asOf": "2026-12-06",
       "source": "CoinGecko",
       "tier": 1,
       "stale": false,
@@ -260,687 +260,908 @@
     "source": "BIS, Jun 2025"
   },
   "crypto": {
-    "totalT": 2.6923,
+    "totalT": 1.7201,
     "athT": 4.27,
     "athDate": "2025-10",
-    "volume24hB": 73.38,
+    "volume24hB": 117.91,
     "btc": {
-      "capT": 1.5966,
-      "dominancePct": 59.1111,
-      "priceUsd": 79511
+      "capT": 0.9407,
+      "dominancePct": 54.6757,
+      "priceUsd": 46759
     },
     "eth": {
-      "capB": 304.22,
-      "dominancePct": 11.2631,
-      "priceUsd": 2493.09
+      "capB": 176.29,
+      "dominancePct": 10.2588,
+      "priceUsd": 1441.43
     },
-    "stablecoinsB": 247.8,
+    "stablecoinsB": 233.2,
     "top5": [
       {
         "rank": 1,
         "id": "bitcoin",
         "symbol": "BTC",
         "name": "Bitcoin",
-        "priceUsd": 79511,
-        "capB": 1596.6,
-        "change24hPct": -0.58
+        "priceUsd": 46759,
+        "capB": 940.7,
+        "change24hPct": 10.15
       },
       {
         "rank": 2,
         "id": "ethereum",
         "symbol": "ETH",
         "name": "Ethereum",
-        "priceUsd": 2493.09,
-        "capB": 304.2,
-        "change24hPct": -0.35
+        "priceUsd": 1441.43,
+        "capB": 176.3,
+        "change24hPct": 10.78
       },
       {
         "rank": 3,
         "id": "tether",
         "symbol": "USDT",
         "name": "Tether",
-        "priceUsd": 0.99992,
-        "capB": 183.4,
-        "change24hPct": -0.01
+        "priceUsd": 0.999207,
+        "capB": 172.5,
+        "change24hPct": 0.01
       },
       {
         "rank": 4,
-        "id": "binancecoin",
-        "symbol": "BNB",
-        "name": "BNB",
-        "priceUsd": 745.72,
-        "capB": 99.3,
-        "change24hPct": -1.54
+        "id": "usd-coin",
+        "symbol": "USDC",
+        "name": "USDC",
+        "priceUsd": 0.999614,
+        "capB": 68.8,
+        "change24hPct": 0
       },
       {
         "rank": 5,
-        "id": "ripple",
-        "symbol": "XRP",
-        "name": "XRP",
-        "priceUsd": 1.4,
-        "capB": 88.1,
-        "change24hPct": -1.31
+        "id": "binancecoin",
+        "symbol": "BNB",
+        "name": "BNB",
+        "priceUsd": 457.72,
+        "capB": 60.2,
+        "change24hPct": 10.1
       }
     ],
     "sparklineData": [
       {
-        "date": "2026-07-04",
-        "totalT": 2.2552
-      },
-      {
-        "date": "2026-07-05",
-        "totalT": 2.2604
-      },
-      {
-        "date": "2026-07-06",
-        "totalT": 2.2625
-      },
-      {
-        "date": "2026-07-07",
-        "totalT": 2.272
-      },
-      {
-        "date": "2026-07-08",
-        "totalT": 2.2221
-      },
-      {
-        "date": "2026-07-09",
-        "totalT": 2.247
-      },
-      {
-        "date": "2026-07-10",
-        "totalT": 2.29
-      },
-      {
-        "date": "2026-07-11",
-        "totalT": 2.2835
-      },
-      {
-        "date": "2026-07-12",
-        "totalT": 2.2785
-      },
-      {
-        "date": "2026-07-13",
-        "totalT": 2.2541
-      },
-      {
-        "date": "2026-07-14",
-        "totalT": 2.2367
-      },
-      {
-        "date": "2026-07-15",
-        "totalT": 2.2992
-      },
-      {
-        "date": "2026-07-16",
-        "totalT": 2.2846
-      },
-      {
-        "date": "2026-07-17",
-        "totalT": 2.2446
-      },
-      {
-        "date": "2026-07-18",
-        "totalT": 2.2738
-      },
-      {
-        "date": "2026-07-19",
-        "totalT": 2.2898
-      },
-      {
-        "date": "2026-07-20",
-        "totalT": 2.2806
-      },
-      {
-        "date": "2026-07-21",
-        "totalT": 2.3416
-      },
-      {
-        "date": "2026-07-22",
-        "totalT": 2.3313
-      },
-      {
-        "date": "2026-07-23",
-        "totalT": 2.3233
-      },
-      {
-        "date": "2026-07-24",
-        "totalT": 2.3096
-      },
-      {
-        "date": "2026-07-25",
-        "totalT": 2.2682
-      },
-      {
-        "date": "2026-07-26",
-        "totalT": 2.2868
-      },
-      {
-        "date": "2026-07-27",
-        "totalT": 2.3177
-      },
-      {
-        "date": "2026-07-28",
-        "totalT": 2.2568
-      },
-      {
-        "date": "2026-07-29",
-        "totalT": 2.2805
-      },
-      {
-        "date": "2026-07-30",
-        "totalT": 2.2768
-      },
-      {
-        "date": "2026-07-31",
-        "totalT": 2.2679
-      },
-      {
-        "date": "2026-08-01",
-        "totalT": 2.2485
-      },
-      {
-        "date": "2026-08-02",
-        "totalT": 2.259
-      },
-      {
-        "date": "2026-08-03",
-        "totalT": 2.2403
-      },
-      {
-        "date": "2026-08-04",
-        "totalT": 2.2606
-      },
-      {
-        "date": "2026-08-05",
-        "totalT": 2.2737
-      },
-      {
-        "date": "2026-08-06",
-        "totalT": 2.2954
-      },
-      {
-        "date": "2026-08-07",
-        "totalT": 2.2794
-      },
-      {
-        "date": "2026-08-08",
-        "totalT": 2.2966
-      },
-      {
-        "date": "2026-08-09",
-        "totalT": 2.2977
-      },
-      {
-        "date": "2026-08-10",
-        "totalT": 2.3073
-      },
-      {
-        "date": "2026-08-11",
-        "totalT": 2.2692
-      },
-      {
-        "date": "2026-08-12",
-        "totalT": 2.2691
-      },
-      {
-        "date": "2026-08-13",
-        "totalT": 2.275
-      },
-      {
-        "date": "2026-08-14",
-        "totalT": 2.2498
-      },
-      {
-        "date": "2026-08-15",
-        "totalT": 2.2543
-      },
-      {
-        "date": "2026-08-16",
-        "totalT": 2.251
-      },
-      {
-        "date": "2026-08-17",
-        "totalT": 2.2679
-      },
-      {
-        "date": "2026-08-18",
-        "totalT": 2.2802
-      },
-      {
-        "date": "2026-08-19",
-        "totalT": 2.2846
-      },
-      {
-        "date": "2026-08-20",
-        "totalT": 2.3976
-      },
-      {
-        "date": "2026-08-21",
-        "totalT": 2.5592
-      },
-      {
-        "date": "2026-08-22",
-        "totalT": 2.6443
-      },
-      {
-        "date": "2026-08-23",
-        "totalT": 2.5693
-      },
-      {
-        "date": "2026-08-24",
-        "totalT": 2.6223
-      },
-      {
-        "date": "2026-08-25",
-        "totalT": 2.715
-      },
-      {
-        "date": "2026-08-26",
-        "totalT": 2.6663
-      },
-      {
-        "date": "2026-08-27",
-        "totalT": 2.7256
-      },
-      {
-        "date": "2026-08-28",
-        "totalT": 2.63
-      },
-      {
-        "date": "2026-08-29",
-        "totalT": 2.6357
-      },
-      {
-        "date": "2026-08-30",
-        "totalT": 2.6299
-      },
-      {
-        "date": "2026-08-31",
-        "totalT": 2.6463
-      },
-      {
-        "date": "2026-09-01",
-        "totalT": 2.6282
-      },
-      {
-        "date": "2026-09-02",
-        "totalT": 2.5963
-      },
-      {
-        "date": "2026-09-03",
-        "totalT": 2.6157
-      },
-      {
-        "date": "2026-09-04",
-        "totalT": 2.7217
-      },
-      {
-        "date": "2026-09-05",
-        "totalT": 2.7056
-      },
-      {
-        "date": "2026-09-06",
-        "totalT": 2.706
-      },
-      {
         "date": "2026-09-07",
         "totalT": 2.6923
+      },
+      {
+        "date": "2026-09-08",
+        "totalT": 2.6636
+      },
+      {
+        "date": "2026-09-09",
+        "totalT": 2.6816
+      },
+      {
+        "date": "2026-09-10",
+        "totalT": 2.6649
+      },
+      {
+        "date": "2026-09-11",
+        "totalT": 2.6285
+      },
+      {
+        "date": "2026-09-12",
+        "totalT": 2.6639
+      },
+      {
+        "date": "2026-09-13",
+        "totalT": 2.6132
+      },
+      {
+        "date": "2026-09-14",
+        "totalT": 2.6672
+      },
+      {
+        "date": "2026-09-15",
+        "totalT": 2.6402
+      },
+      {
+        "date": "2026-09-16",
+        "totalT": 2.5983
+      },
+      {
+        "date": "2026-09-17",
+        "totalT": 2.6164
+      },
+      {
+        "date": "2026-09-18",
+        "totalT": 2.6837
+      },
+      {
+        "date": "2026-09-19",
+        "totalT": 2.7938
+      },
+      {
+        "date": "2026-09-20",
+        "totalT": 2.7294
+      },
+      {
+        "date": "2026-09-21",
+        "totalT": 2.8894
+      },
+      {
+        "date": "2026-09-22",
+        "totalT": 2.9199
+      },
+      {
+        "date": "2026-09-23",
+        "totalT": 2.9166
+      },
+      {
+        "date": "2026-09-24",
+        "totalT": 2.8266
+      },
+      {
+        "date": "2026-09-25",
+        "totalT": 2.8836
+      },
+      {
+        "date": "2026-09-26",
+        "totalT": 2.897
+      },
+      {
+        "date": "2026-09-27",
+        "totalT": 2.8937
+      },
+      {
+        "date": "2026-09-28",
+        "totalT": 2.892
+      },
+      {
+        "date": "2026-09-29",
+        "totalT": 2.9028
+      },
+      {
+        "date": "2026-09-30",
+        "totalT": 2.8892
+      },
+      {
+        "date": "2026-10-01",
+        "totalT": 2.8692
+      },
+      {
+        "date": "2026-10-02",
+        "totalT": 2.9534
+      },
+      {
+        "date": "2026-10-03",
+        "totalT": 2.8697
+      },
+      {
+        "date": "2026-10-04",
+        "totalT": 2.8856
+      },
+      {
+        "date": "2026-10-05",
+        "totalT": 2.9325
+      },
+      {
+        "date": "2026-10-06",
+        "totalT": 2.9376
+      },
+      {
+        "date": "2026-10-07",
+        "totalT": 2.8454
+      },
+      {
+        "date": "2026-10-08",
+        "totalT": 2.8148
+      },
+      {
+        "date": "2026-10-09",
+        "totalT": 2.8073
+      },
+      {
+        "date": "2026-10-10",
+        "totalT": 2.7849
+      },
+      {
+        "date": "2026-10-11",
+        "totalT": 2.7899
+      },
+      {
+        "date": "2026-10-12",
+        "totalT": 2.8069
+      },
+      {
+        "date": "2026-10-13",
+        "totalT": 2.8189
+      },
+      {
+        "date": "2026-10-14",
+        "totalT": 2.7988
+      },
+      {
+        "date": "2026-10-15",
+        "totalT": 2.7071
+      },
+      {
+        "date": "2026-10-16",
+        "totalT": 2.7867
+      },
+      {
+        "date": "2026-10-17",
+        "totalT": 2.759
+      },
+      {
+        "date": "2026-10-18",
+        "totalT": 2.7376
+      },
+      {
+        "date": "2026-10-19",
+        "totalT": 2.7751
+      },
+      {
+        "date": "2026-10-20",
+        "totalT": 2.7438
+      },
+      {
+        "date": "2026-10-21",
+        "totalT": 2.8051
+      },
+      {
+        "date": "2026-10-22",
+        "totalT": 2.736
+      },
+      {
+        "date": "2026-10-23",
+        "totalT": 2.7278
+      },
+      {
+        "date": "2026-10-24",
+        "totalT": 2.6906
+      },
+      {
+        "date": "2026-10-25",
+        "totalT": 2.6848
+      },
+      {
+        "date": "2026-10-26",
+        "totalT": 2.7082
+      },
+      {
+        "date": "2026-10-27",
+        "totalT": 2.668
+      },
+      {
+        "date": "2026-10-28",
+        "totalT": 2.7224
+      },
+      {
+        "date": "2026-10-29",
+        "totalT": 2.7001
+      },
+      {
+        "date": "2026-10-30",
+        "totalT": 2.6231
+      },
+      {
+        "date": "2026-10-31",
+        "totalT": 2.627
+      },
+      {
+        "date": "2026-11-01",
+        "totalT": 2.6379
+      },
+      {
+        "date": "2026-11-02",
+        "totalT": 2.6326
+      },
+      {
+        "date": "2026-11-03",
+        "totalT": 2.6092
+      },
+      {
+        "date": "2026-11-04",
+        "totalT": 2.645
+      },
+      {
+        "date": "2026-11-05",
+        "totalT": 2.6806
+      },
+      {
+        "date": "2026-11-06",
+        "totalT": 2.5653
+      },
+      {
+        "date": "2026-11-07",
+        "totalT": 2.5661
+      },
+      {
+        "date": "2026-11-08",
+        "totalT": 2.543
+      },
+      {
+        "date": "2026-11-09",
+        "totalT": 2.5276
+      },
+      {
+        "date": "2026-11-10",
+        "totalT": 2.4919
+      },
+      {
+        "date": "2026-11-11",
+        "totalT": 2.4726
+      },
+      {
+        "date": "2026-11-12",
+        "totalT": 2.406
+      },
+      {
+        "date": "2026-11-13",
+        "totalT": 2.3541
+      },
+      {
+        "date": "2026-11-14",
+        "totalT": 2.2763
+      },
+      {
+        "date": "2026-11-15",
+        "totalT": 2.2104
+      },
+      {
+        "date": "2026-11-16",
+        "totalT": 2.2111
+      },
+      {
+        "date": "2026-11-17",
+        "totalT": 2.1818
+      },
+      {
+        "date": "2026-11-18",
+        "totalT": 2.186
+      },
+      {
+        "date": "2026-11-19",
+        "totalT": 2.1641
+      },
+      {
+        "date": "2026-11-20",
+        "totalT": 2.0838
+      },
+      {
+        "date": "2026-11-21",
+        "totalT": 2.0899
+      },
+      {
+        "date": "2026-11-22",
+        "totalT": 2.0987
+      },
+      {
+        "date": "2026-11-23",
+        "totalT": 2.1287
+      },
+      {
+        "date": "2026-11-24",
+        "totalT": 2.0833
+      },
+      {
+        "date": "2026-11-25",
+        "totalT": 2.044
+      },
+      {
+        "date": "2026-11-26",
+        "totalT": 2.1017
+      },
+      {
+        "date": "2026-11-27",
+        "totalT": 2.0899
+      },
+      {
+        "date": "2026-11-28",
+        "totalT": 2.0605
+      },
+      {
+        "date": "2026-11-29",
+        "totalT": 2.0536
+      },
+      {
+        "date": "2026-11-30",
+        "totalT": 2.0366
+      },
+      {
+        "date": "2026-12-02",
+        "totalT": 2.0814
+      },
+      {
+        "date": "2026-12-03",
+        "totalT": 1.9837
+      },
+      {
+        "date": "2026-12-04",
+        "totalT": 1.8567
+      },
+      {
+        "date": "2026-12-05",
+        "totalT": 1.6037
+      },
+      {
+        "date": "2026-12-06",
+        "totalT": 1.7201
       }
     ]
   },
   "gold": {
-    "spotUsdPerOz": 4395,
+    "spotUsdPerOz": 3795.15,
     "aboveGroundTonnes": 220000,
-    "impliedCapT": 31.087,
+    "impliedCapT": 26.844,
     "sparklineData": [
-      {
-        "date": "2026-07-05",
-        "spotUsdPerOz": 4176.1,
-        "impliedCapT": 29.538
-      },
-      {
-        "date": "2026-07-06",
-        "spotUsdPerOz": 4153.9,
-        "impliedCapT": 29.381
-      },
-      {
-        "date": "2026-07-07",
-        "spotUsdPerOz": 4132.3,
-        "impliedCapT": 29.228
-      },
-      {
-        "date": "2026-07-08",
-        "spotUsdPerOz": 4064.8,
-        "impliedCapT": 28.751
-      },
-      {
-        "date": "2026-07-09",
-        "spotUsdPerOz": 4106,
-        "impliedCapT": 29.042
-      },
-      {
-        "date": "2026-07-10",
-        "spotUsdPerOz": 4104.5,
-        "impliedCapT": 29.032
-      },
-      {
-        "date": "2026-07-11",
-        "spotUsdPerOz": 4121.4,
-        "impliedCapT": 29.151
-      },
-      {
-        "date": "2026-07-12",
-        "spotUsdPerOz": 4121.4,
-        "impliedCapT": 29.151
-      },
-      {
-        "date": "2026-07-13",
-        "spotUsdPerOz": 4074.1,
-        "impliedCapT": 28.817
-      },
-      {
-        "date": "2026-07-14",
-        "spotUsdPerOz": 4022.1,
-        "impliedCapT": 28.449
-      },
-      {
-        "date": "2026-07-15",
-        "spotUsdPerOz": 4029.9,
-        "impliedCapT": 28.504
-      },
-      {
-        "date": "2026-07-16",
-        "spotUsdPerOz": 4034.2,
-        "impliedCapT": 28.535
-      },
-      {
-        "date": "2026-07-17",
-        "spotUsdPerOz": 3994.4,
-        "impliedCapT": 28.253
-      },
-      {
-        "date": "2026-07-18",
-        "spotUsdPerOz": 4019.3,
-        "impliedCapT": 28.429
-      },
-      {
-        "date": "2026-07-19",
-        "spotUsdPerOz": 4019.3,
-        "impliedCapT": 28.429
-      },
-      {
-        "date": "2026-07-20",
-        "spotUsdPerOz": 4017,
-        "impliedCapT": 28.413
-      },
-      {
-        "date": "2026-07-21",
-        "spotUsdPerOz": 4063.6,
-        "impliedCapT": 28.742
-      },
-      {
-        "date": "2026-07-22",
-        "spotUsdPerOz": 4117.5,
-        "impliedCapT": 29.124
-      },
-      {
-        "date": "2026-07-23",
-        "spotUsdPerOz": 4091.8,
-        "impliedCapT": 28.942
-      },
-      {
-        "date": "2026-07-24",
-        "spotUsdPerOz": 4053.8,
-        "impliedCapT": 28.673
-      },
-      {
-        "date": "2026-07-25",
-        "spotUsdPerOz": 4053.7,
-        "impliedCapT": 28.672
-      },
-      {
-        "date": "2026-07-26",
-        "spotUsdPerOz": 4053.7,
-        "impliedCapT": 28.672
-      },
-      {
-        "date": "2026-07-27",
-        "spotUsdPerOz": 4094.4,
-        "impliedCapT": 28.96
-      },
-      {
-        "date": "2026-07-28",
-        "spotUsdPerOz": 4047.1,
-        "impliedCapT": 28.626
-      },
-      {
-        "date": "2026-07-29",
-        "spotUsdPerOz": 4038,
-        "impliedCapT": 28.561
-      },
-      {
-        "date": "2026-07-30",
-        "spotUsdPerOz": 4070.7,
-        "impliedCapT": 28.793
-      },
-      {
-        "date": "2026-07-31",
-        "spotUsdPerOz": 4057.7,
-        "impliedCapT": 28.701
-      },
-      {
-        "date": "2026-08-01",
-        "spotUsdPerOz": 4043.7,
-        "impliedCapT": 28.602
-      },
-      {
-        "date": "2026-08-02",
-        "spotUsdPerOz": 4043.7,
-        "impliedCapT": 28.602
-      },
-      {
-        "date": "2026-08-03",
-        "spotUsdPerOz": 4057.8,
-        "impliedCapT": 28.701
-      },
-      {
-        "date": "2026-08-04",
-        "spotUsdPerOz": 4054.4,
-        "impliedCapT": 28.677
-      },
-      {
-        "date": "2026-08-05",
-        "spotUsdPerOz": 4164.4,
-        "impliedCapT": 29.455
-      },
-      {
-        "date": "2026-08-06",
-        "spotUsdPerOz": 4280.3,
-        "impliedCapT": 30.275
-      },
-      {
-        "date": "2026-08-07",
-        "spotUsdPerOz": 4288.2,
-        "impliedCapT": 30.331
-      },
-      {
-        "date": "2026-08-08",
-        "spotUsdPerOz": 4343.3,
-        "impliedCapT": 30.721
-      },
-      {
-        "date": "2026-08-09",
-        "spotUsdPerOz": 4343.3,
-        "impliedCapT": 30.721
-      },
-      {
-        "date": "2026-08-10",
-        "spotUsdPerOz": 4355.9,
-        "impliedCapT": 30.81
-      },
-      {
-        "date": "2026-08-11",
-        "spotUsdPerOz": 4362.3,
-        "impliedCapT": 30.855
-      },
-      {
-        "date": "2026-08-12",
-        "spotUsdPerOz": 4409.9,
-        "impliedCapT": 31.192
-      },
-      {
-        "date": "2026-08-13",
-        "spotUsdPerOz": 4374.5,
-        "impliedCapT": 30.942
-      },
-      {
-        "date": "2026-08-14",
-        "spotUsdPerOz": 4341.6,
-        "impliedCapT": 30.709
-      },
-      {
-        "date": "2026-08-15",
-        "spotUsdPerOz": 4377.6,
-        "impliedCapT": 30.963
-      },
-      {
-        "date": "2026-08-16",
-        "spotUsdPerOz": 4377.6,
-        "impliedCapT": 30.963
-      },
-      {
-        "date": "2026-08-17",
-        "spotUsdPerOz": 4397.9,
-        "impliedCapT": 31.107
-      },
-      {
-        "date": "2026-08-18",
-        "spotUsdPerOz": 4398.6,
-        "impliedCapT": 31.112
-      },
-      {
-        "date": "2026-08-19",
-        "spotUsdPerOz": 4351.8,
-        "impliedCapT": 30.781
-      },
-      {
-        "date": "2026-08-20",
-        "spotUsdPerOz": 4489,
-        "impliedCapT": 31.751
-      },
-      {
-        "date": "2026-08-21",
-        "spotUsdPerOz": 4564.5,
-        "impliedCapT": 32.285
-      },
-      {
-        "date": "2026-08-22",
-        "spotUsdPerOz": 4604.4,
-        "impliedCapT": 32.568
-      },
-      {
-        "date": "2026-08-23",
-        "spotUsdPerOz": 4604.4,
-        "impliedCapT": 32.568
-      },
-      {
-        "date": "2026-08-24",
-        "spotUsdPerOz": 4645.2,
-        "impliedCapT": 32.856
-      },
-      {
-        "date": "2026-08-25",
-        "spotUsdPerOz": 4642.5,
-        "impliedCapT": 32.837
-      },
-      {
-        "date": "2026-08-26",
-        "spotUsdPerOz": 4638.5,
-        "impliedCapT": 32.809
-      },
-      {
-        "date": "2026-08-27",
-        "spotUsdPerOz": 4609.8,
-        "impliedCapT": 32.606
-      },
-      {
-        "date": "2026-08-28",
-        "spotUsdPerOz": 4455.2,
-        "impliedCapT": 31.512
-      },
-      {
-        "date": "2026-08-29",
-        "spotUsdPerOz": 4456.4,
-        "impliedCapT": 31.521
-      },
-      {
-        "date": "2026-08-30",
-        "spotUsdPerOz": 4456.4,
-        "impliedCapT": 31.521
-      },
-      {
-        "date": "2026-08-31",
-        "spotUsdPerOz": 4434,
-        "impliedCapT": 31.362
-      },
-      {
-        "date": "2026-09-01",
-        "spotUsdPerOz": 4382.4,
-        "impliedCapT": 30.997
-      },
-      {
-        "date": "2026-09-02",
-        "spotUsdPerOz": 4322.1,
-        "impliedCapT": 30.571
-      },
-      {
-        "date": "2026-09-03",
-        "spotUsdPerOz": 4432.9,
-        "impliedCapT": 31.355
-      },
-      {
-        "date": "2026-09-04",
-        "spotUsdPerOz": 4471.1,
-        "impliedCapT": 31.625
-      },
-      {
-        "date": "2026-09-05",
-        "spotUsdPerOz": 4431.1,
-        "impliedCapT": 31.342
-      },
-      {
-        "date": "2026-09-06",
-        "spotUsdPerOz": 4431.1,
-        "impliedCapT": 31.342
-      },
       {
         "date": "2026-09-07",
         "spotUsdPerOz": 4395,
         "impliedCapT": 31.087
+      },
+      {
+        "date": "2026-09-08",
+        "spotUsdPerOz": 4397.4,
+        "impliedCapT": 31.103
+      },
+      {
+        "date": "2026-09-09",
+        "spotUsdPerOz": 4405.1,
+        "impliedCapT": 31.158
+      },
+      {
+        "date": "2026-09-10",
+        "spotUsdPerOz": 4384,
+        "impliedCapT": 31.009
+      },
+      {
+        "date": "2026-09-11",
+        "spotUsdPerOz": 4338,
+        "impliedCapT": 30.683
+      },
+      {
+        "date": "2026-09-12",
+        "spotUsdPerOz": 4349.7,
+        "impliedCapT": 30.766
+      },
+      {
+        "date": "2026-09-13",
+        "spotUsdPerOz": 4349.7,
+        "impliedCapT": 30.766
+      },
+      {
+        "date": "2026-09-14",
+        "spotUsdPerOz": 4283.4,
+        "impliedCapT": 30.297
+      },
+      {
+        "date": "2026-09-15",
+        "spotUsdPerOz": 4282.1,
+        "impliedCapT": 30.288
+      },
+      {
+        "date": "2026-09-16",
+        "spotUsdPerOz": 4351.9,
+        "impliedCapT": 30.782
+      },
+      {
+        "date": "2026-09-17",
+        "spotUsdPerOz": 4325.8,
+        "impliedCapT": 30.597
+      },
+      {
+        "date": "2026-09-18",
+        "spotUsdPerOz": 4388.4,
+        "impliedCapT": 31.04
+      },
+      {
+        "date": "2026-09-19",
+        "spotUsdPerOz": 4379,
+        "impliedCapT": 30.973
+      },
+      {
+        "date": "2026-09-20",
+        "spotUsdPerOz": 4379,
+        "impliedCapT": 30.973
+      },
+      {
+        "date": "2026-09-21",
+        "spotUsdPerOz": 4364,
+        "impliedCapT": 30.867
+      },
+      {
+        "date": "2026-09-22",
+        "spotUsdPerOz": 4314.9,
+        "impliedCapT": 30.52
+      },
+      {
+        "date": "2026-09-23",
+        "spotUsdPerOz": 4302.8,
+        "impliedCapT": 30.434
+      },
+      {
+        "date": "2026-09-24",
+        "spotUsdPerOz": 4260.7,
+        "impliedCapT": 30.137
+      },
+      {
+        "date": "2026-09-25",
+        "spotUsdPerOz": 4304.6,
+        "impliedCapT": 30.447
+      },
+      {
+        "date": "2026-09-26",
+        "spotUsdPerOz": 4286.2,
+        "impliedCapT": 30.317
+      },
+      {
+        "date": "2026-09-27",
+        "spotUsdPerOz": 4286.2,
+        "impliedCapT": 30.317
+      },
+      {
+        "date": "2026-09-28",
+        "spotUsdPerOz": 4159.8,
+        "impliedCapT": 29.423
+      },
+      {
+        "date": "2026-09-29",
+        "spotUsdPerOz": 4155.6,
+        "impliedCapT": 29.393
+      },
+      {
+        "date": "2026-09-30",
+        "spotUsdPerOz": 4219,
+        "impliedCapT": 29.842
+      },
+      {
+        "date": "2026-10-01",
+        "spotUsdPerOz": 4176.8,
+        "impliedCapT": 29.543
+      },
+      {
+        "date": "2026-10-02",
+        "spotUsdPerOz": 4219.6,
+        "impliedCapT": 29.846
+      },
+      {
+        "date": "2026-10-03",
+        "spotUsdPerOz": 4141.8,
+        "impliedCapT": 29.296
+      },
+      {
+        "date": "2026-10-04",
+        "spotUsdPerOz": 4141.8,
+        "impliedCapT": 29.296
+      },
+      {
+        "date": "2026-10-05",
+        "spotUsdPerOz": 4134.6,
+        "impliedCapT": 29.245
+      },
+      {
+        "date": "2026-10-06",
+        "spotUsdPerOz": 4172,
+        "impliedCapT": 29.509
+      },
+      {
+        "date": "2026-10-07",
+        "spotUsdPerOz": 4097.7,
+        "impliedCapT": 28.984
+      },
+      {
+        "date": "2026-10-08",
+        "spotUsdPerOz": 4124,
+        "impliedCapT": 29.17
+      },
+      {
+        "date": "2026-10-09",
+        "spotUsdPerOz": 4180.3,
+        "impliedCapT": 29.568
+      },
+      {
+        "date": "2026-10-10",
+        "spotUsdPerOz": 4195.6,
+        "impliedCapT": 29.676
+      },
+      {
+        "date": "2026-10-11",
+        "spotUsdPerOz": 4195.6,
+        "impliedCapT": 29.676
+      },
+      {
+        "date": "2026-10-12",
+        "spotUsdPerOz": 4171.4,
+        "impliedCapT": 29.505
+      },
+      {
+        "date": "2026-10-13",
+        "spotUsdPerOz": 4171.4,
+        "impliedCapT": 29.505
+      },
+      {
+        "date": "2026-10-14",
+        "spotUsdPerOz": 4139.1,
+        "impliedCapT": 29.276
+      },
+      {
+        "date": "2026-10-15",
+        "spotUsdPerOz": 4178.8,
+        "impliedCapT": 29.557
+      },
+      {
+        "date": "2026-10-16",
+        "spotUsdPerOz": 4178.4,
+        "impliedCapT": 29.554
+      },
+      {
+        "date": "2026-10-17",
+        "spotUsdPerOz": 4166.1,
+        "impliedCapT": 29.467
+      },
+      {
+        "date": "2026-10-18",
+        "spotUsdPerOz": 4166.1,
+        "impliedCapT": 29.467
+      },
+      {
+        "date": "2026-10-19",
+        "spotUsdPerOz": 4166,
+        "impliedCapT": 29.467
+      },
+      {
+        "date": "2026-10-20",
+        "spotUsdPerOz": 4124.9,
+        "impliedCapT": 29.176
+      },
+      {
+        "date": "2026-10-21",
+        "spotUsdPerOz": 4138.7,
+        "impliedCapT": 29.274
+      },
+      {
+        "date": "2026-10-22",
+        "spotUsdPerOz": 4067.4,
+        "impliedCapT": 28.769
+      },
+      {
+        "date": "2026-10-23",
+        "spotUsdPerOz": 4026,
+        "impliedCapT": 28.477
+      },
+      {
+        "date": "2026-10-24",
+        "spotUsdPerOz": 3996.9,
+        "impliedCapT": 28.271
+      },
+      {
+        "date": "2026-10-25",
+        "spotUsdPerOz": 3996.9,
+        "impliedCapT": 28.271
+      },
+      {
+        "date": "2026-10-26",
+        "spotUsdPerOz": 4018.1,
+        "impliedCapT": 28.421
+      },
+      {
+        "date": "2026-10-27",
+        "spotUsdPerOz": 4017.5,
+        "impliedCapT": 28.416
+      },
+      {
+        "date": "2026-10-28",
+        "spotUsdPerOz": 4054.3,
+        "impliedCapT": 28.677
+      },
+      {
+        "date": "2026-10-29",
+        "spotUsdPerOz": 4021.5,
+        "impliedCapT": 28.445
+      },
+      {
+        "date": "2026-10-30",
+        "spotUsdPerOz": 3958.3,
+        "impliedCapT": 27.998
+      },
+      {
+        "date": "2026-10-31",
+        "spotUsdPerOz": 3876.4,
+        "impliedCapT": 27.418
+      },
+      {
+        "date": "2026-11-01",
+        "spotUsdPerOz": 3876.4,
+        "impliedCapT": 27.418
+      },
+      {
+        "date": "2026-11-02",
+        "spotUsdPerOz": 3960.7,
+        "impliedCapT": 28.015
+      },
+      {
+        "date": "2026-11-03",
+        "spotUsdPerOz": 3953.2,
+        "impliedCapT": 27.962
+      },
+      {
+        "date": "2026-11-04",
+        "spotUsdPerOz": 4035.5,
+        "impliedCapT": 28.544
+      },
+      {
+        "date": "2026-11-05",
+        "spotUsdPerOz": 4133.4,
+        "impliedCapT": 29.236
+      },
+      {
+        "date": "2026-11-06",
+        "spotUsdPerOz": 4038.6,
+        "impliedCapT": 28.566
+      },
+      {
+        "date": "2026-11-07",
+        "spotUsdPerOz": 4072.1,
+        "impliedCapT": 28.803
+      },
+      {
+        "date": "2026-11-08",
+        "spotUsdPerOz": 4072.1,
+        "impliedCapT": 28.803
+      },
+      {
+        "date": "2026-11-09",
+        "spotUsdPerOz": 4127.6,
+        "impliedCapT": 29.195
+      },
+      {
+        "date": "2026-11-10",
+        "spotUsdPerOz": 4035.6,
+        "impliedCapT": 28.544
+      },
+      {
+        "date": "2026-11-11",
+        "spotUsdPerOz": 4031.7,
+        "impliedCapT": 28.517
+      },
+      {
+        "date": "2026-11-12",
+        "spotUsdPerOz": 3860.2,
+        "impliedCapT": 27.304
+      },
+      {
+        "date": "2026-11-13",
+        "spotUsdPerOz": 3895.7,
+        "impliedCapT": 27.555
+      },
+      {
+        "date": "2026-11-14",
+        "spotUsdPerOz": 3887.6,
+        "impliedCapT": 27.498
+      },
+      {
+        "date": "2026-11-15",
+        "spotUsdPerOz": 3887.6,
+        "impliedCapT": 27.498
+      },
+      {
+        "date": "2026-11-16",
+        "spotUsdPerOz": 3868.67,
+        "impliedCapT": 27.364
+      },
+      {
+        "date": "2026-11-17",
+        "spotUsdPerOz": 3879.65,
+        "impliedCapT": 27.441
+      },
+      {
+        "date": "2026-11-18",
+        "spotUsdPerOz": 3759.32,
+        "impliedCapT": 26.59
+      },
+      {
+        "date": "2026-11-19",
+        "spotUsdPerOz": 3690.35,
+        "impliedCapT": 26.102
+      },
+      {
+        "date": "2026-11-20",
+        "spotUsdPerOz": 3564.9,
+        "impliedCapT": 25.215
+      },
+      {
+        "date": "2026-11-21",
+        "spotUsdPerOz": 3539,
+        "impliedCapT": 25.032
+      },
+      {
+        "date": "2026-11-22",
+        "spotUsdPerOz": 3539,
+        "impliedCapT": 25.032
+      },
+      {
+        "date": "2026-11-23",
+        "spotUsdPerOz": 3654.25,
+        "impliedCapT": 25.847
+      },
+      {
+        "date": "2026-11-24",
+        "spotUsdPerOz": 3563.15,
+        "impliedCapT": 25.203
+      },
+      {
+        "date": "2026-11-25",
+        "spotUsdPerOz": 3486.7,
+        "impliedCapT": 24.662
+      },
+      {
+        "date": "2026-11-26",
+        "spotUsdPerOz": 3571.8,
+        "impliedCapT": 25.264
+      },
+      {
+        "date": "2026-11-27",
+        "spotUsdPerOz": 3623.5,
+        "impliedCapT": 25.63
+      },
+      {
+        "date": "2026-11-28",
+        "spotUsdPerOz": 3650,
+        "impliedCapT": 25.817
+      },
+      {
+        "date": "2026-11-29",
+        "spotUsdPerOz": 3668.5,
+        "impliedCapT": 25.948
+      },
+      {
+        "date": "2026-11-30",
+        "spotUsdPerOz": 3659.75,
+        "impliedCapT": 25.886
+      },
+      {
+        "date": "2026-12-02",
+        "spotUsdPerOz": 3580.15,
+        "impliedCapT": 25.323
+      },
+      {
+        "date": "2026-12-03",
+        "spotUsdPerOz": 3685.72,
+        "impliedCapT": 26.07
+      },
+      {
+        "date": "2026-12-04",
+        "spotUsdPerOz": 3728.34,
+        "impliedCapT": 26.371
+      },
+      {
+        "date": "2026-12-05",
+        "spotUsdPerOz": 3795.15,
+        "impliedCapT": 26.844
+      },
+      {
+        "date": "2026-12-06",
+        "spotUsdPerOz": 3795.15,
+        "impliedCapT": 26.844
       }
     ]
   },
   "deltas": {
-    "generatedAt": "2026-09-07",
+    "generatedAt": "2026-12-06",
     "day": {
       "crypto": {
-        "pct": -0.51,
-        "absT": -0.0137
+        "pct": 7.26,
+        "absT": 0.1164
       },
       "gold": {
-        "pct": -0.81,
-        "absT": -0.255
+        "pct": 0,
+        "absT": 0
       }
     },
     "month": {
       "crypto": {
-        "pct": 17.23,
-        "absT": 0.3957
+        "pct": -32.95,
+        "absT": -0.8452
       },
       "gold": {
-        "pct": 1.19,
-        "absT": 0.366
+        "pct": -6.03,
+        "absT": -1.722
       }
     }
   },
@@ -1047,14 +1268,14 @@
     }
   ],
   "worldGdp": {
-    "totalT": 126.3,
-    "asOf": "2026-09-07",
+    "totalT": 128,
+    "asOf": "2026-12-06",
     "source": "IMF World Economic Outlook, DataMapper API (live)",
     "topCountries": [
       {
         "rank": 1,
         "country": "United States",
-        "gdpT": 32.38,
+        "gdpT": 32.64,
         "popM": 341,
         "medianAge": 38.9,
         "workPopPct": 65
@@ -1062,7 +1283,7 @@
       {
         "rank": 2,
         "country": "China",
-        "gdpT": 20.85,
+        "gdpT": 21.55,
         "popM": 1408,
         "medianAge": 39,
         "workPopPct": 68
@@ -1070,7 +1291,7 @@
       {
         "rank": 3,
         "country": "Germany",
-        "gdpT": 5.45,
+        "gdpT": 5.47,
         "popM": 84,
         "medianAge": 44.6,
         "workPopPct": 64
@@ -1078,7 +1299,7 @@
       {
         "rank": 4,
         "country": "Japan",
-        "gdpT": 4.38,
+        "gdpT": 4.34,
         "popM": 124,
         "medianAge": 49,
         "workPopPct": 59
@@ -1086,7 +1307,7 @@
       {
         "rank": 5,
         "country": "United Kingdom",
-        "gdpT": 4.26,
+        "gdpT": 4.27,
         "popM": 68,
         "medianAge": 40.7,
         "workPopPct": 64
@@ -1094,7 +1315,7 @@
       {
         "rank": 6,
         "country": "India",
-        "gdpT": 4.15,
+        "gdpT": 4.06,
         "popM": 1441,
         "medianAge": 28.7,
         "workPopPct": 67
@@ -1102,7 +1323,7 @@
       {
         "rank": 7,
         "country": "France",
-        "gdpT": 3.6,
+        "gdpT": 3.55,
         "popM": 68,
         "medianAge": 42.3,
         "workPopPct": 62
@@ -1110,7 +1331,7 @@
       {
         "rank": 8,
         "country": "Italy",
-        "gdpT": 2.74,
+        "gdpT": 2.7,
         "popM": 59,
         "medianAge": 46.6,
         "workPopPct": 63
@@ -1118,7 +1339,7 @@
       {
         "rank": 9,
         "country": "Canada",
-        "gdpT": 2.51,
+        "gdpT": 2.49,
         "popM": 40,
         "medianAge": 41.8,
         "workPopPct": 66
@@ -1126,7 +1347,7 @@
       {
         "rank": 10,
         "country": "Brazil",
-        "gdpT": 2.64,
+        "gdpT": 2.65,
         "popM": 216,
         "medianAge": 33.7,
         "workPopPct": 70
@@ -1156,7 +1377,7 @@
         "name": "Federal Reserve",
         "abbr": "Fed",
         "flag": "🇺🇸",
-        "balanceSheetT": 6.737
+        "balanceSheetT": 6.738
       },
       {
         "name": "Bank of Japan",
@@ -1226,16 +1447,16 @@
     ]
   },
   "topPrivateCompanies": {
-    "asOf": "2026-09-07",
+    "asOf": "2026-12-06",
     "source": "Live: price (Yahoo Finance) × shares outstanding (curated, reviewed quarterly)",
     "companies": [
       {
         "rank": 1,
-        "name": "NVIDIA",
-        "ticker": "NVDA",
+        "name": "Apple",
+        "ticker": "AAPL",
         "flag": "🇺🇸",
-        "sector": "AI / Chips",
-        "capT": 5.09
+        "sector": "Consumer Tech",
+        "capT": 4.85
       },
       {
         "rank": 2,
@@ -1243,23 +1464,23 @@
         "ticker": "GOOG",
         "flag": "🇺🇸",
         "sector": "Internet",
-        "capT": 4.55
+        "capT": 3.82
       },
       {
         "rank": 3,
-        "name": "Apple",
-        "ticker": "AAPL",
-        "flag": "🇺🇸",
-        "sector": "Consumer Tech",
-        "capT": 4.49
-      },
-      {
-        "rank": 4,
         "name": "Microsoft",
         "ticker": "MSFT",
         "flag": "🇺🇸",
         "sector": "Cloud",
-        "capT": 3.69
+        "capT": 3.32
+      },
+      {
+        "rank": 4,
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "flag": "🇺🇸",
+        "sector": "AI / Chips",
+        "capT": 3.07
       },
       {
         "rank": 5,
@@ -1267,7 +1488,7 @@
         "ticker": "AMZN",
         "flag": "🇺🇸",
         "sector": "E-Commerce/Cloud",
-        "capT": 2.99
+        "capT": 2.94
       },
       {
         "rank": 6,
@@ -1275,39 +1496,39 @@
         "ticker": "TSM",
         "flag": "🇹🇼",
         "sector": "Semiconductors",
-        "capT": 2.15
+        "capT": 1.79
       },
       {
         "rank": 7,
-        "name": "SpaceX",
-        "ticker": "SPCX",
-        "flag": "🇺🇸",
-        "sector": "Aerospace",
-        "capT": 1.51
-      },
-      {
-        "rank": 8,
-        "name": "Broadcom",
-        "ticker": "AVGO",
-        "flag": "🇺🇸",
-        "sector": "Semiconductors",
-        "capT": 1.51
-      },
-      {
-        "rank": 9,
-        "name": "Meta",
-        "ticker": "META",
-        "flag": "🇺🇸",
-        "sector": "Social Media",
-        "capT": 1.27
-      },
-      {
-        "rank": 10,
         "name": "Tesla",
         "ticker": "TSLA",
         "flag": "🇺🇸",
         "sector": "EVs / Energy",
-        "capT": 1.21
+        "capT": 1.4
+      },
+      {
+        "rank": 8,
+        "name": "SpaceX",
+        "ticker": "SPCX",
+        "flag": "🇺🇸",
+        "sector": "Aerospace",
+        "capT": 1.35
+      },
+      {
+        "rank": 9,
+        "name": "Broadcom",
+        "ticker": "AVGO",
+        "flag": "🇺🇸",
+        "sector": "Semiconductors",
+        "capT": 1.34
+      },
+      {
+        "rank": 10,
+        "name": "Meta",
+        "ticker": "META",
+        "flag": "🇺🇸",
+        "sector": "Social Media",
+        "capT": 1.29
       }
     ]
   },
@@ -1859,15 +2080,15 @@
     }
   },
   "marketPulse": {
-    "asOf": "2026-09-07",
+    "asOf": "2026-12-06",
     "markets": [
       {
         "id": "sp500",
         "label": "S&P 500",
         "flag": "🇺🇸",
         "region": "americas",
-        "price": 7718.6,
-        "changePct": 0.09,
+        "price": 7297.07,
+        "changePct": -0.01,
         "stale": false
       },
       {
@@ -1875,8 +2096,8 @@
         "label": "NASDAQ",
         "flag": "🇺🇸",
         "region": "americas",
-        "price": 26506.99,
-        "changePct": 0.4,
+        "price": 24186.78,
+        "changePct": 0.24,
         "stale": false
       },
       {
@@ -1884,8 +2105,8 @@
         "label": "KOSPI",
         "flag": "🇰🇷",
         "region": "asia",
-        "price": 6995.39,
-        "changePct": 2.57,
+        "price": 5241.55,
+        "changePct": 6.63,
         "stale": false
       },
       {
@@ -1893,8 +2114,8 @@
         "label": "Nikkei 225",
         "flag": "🇯🇵",
         "region": "asia",
-        "price": 66399.84,
-        "changePct": 0.28,
+        "price": 59944.73,
+        "changePct": -0.21,
         "stale": false
       },
       {
@@ -1902,8 +2123,8 @@
         "label": "Shanghai",
         "flag": "🇨🇳",
         "region": "asia",
-        "price": 3932.7,
-        "changePct": -1.19,
+        "price": 3618.69,
+        "changePct": -1.52,
         "stale": false
       },
       {
@@ -1911,8 +2132,8 @@
         "label": "DAX",
         "flag": "🇩🇪",
         "region": "emea",
-        "price": 25933.22,
-        "changePct": -1.24,
+        "price": 25917.05,
+        "changePct": 1.87,
         "stale": false
       },
       {
@@ -1920,75 +2141,13 @@
         "label": "FTSE 100",
         "flag": "🇬🇧",
         "region": "emea",
-        "price": 10844.1,
-        "changePct": 0.18,
+        "price": 10976.26,
+        "changePct": 2.59,
         "stale": false
       }
     ]
   },
   "economicEvents": [
-    {
-      "date": "2026-09-10",
-      "label": "ECB rate decision",
-      "kind": "ecb"
-    },
-    {
-      "date": "2026-09-11",
-      "label": "US CPI release",
-      "kind": "cpi"
-    },
-    {
-      "date": "2026-09-16",
-      "label": "FOMC rate decision",
-      "kind": "fed",
-      "note": "incl. dot plot"
-    },
-    {
-      "date": "2026-09-18",
-      "label": "BoJ policy decision",
-      "kind": "boj"
-    },
-    {
-      "date": "2026-10-02",
-      "label": "US jobs report (NFP)",
-      "kind": "jobs"
-    },
-    {
-      "date": "2026-10-14",
-      "label": "US CPI release",
-      "kind": "cpi"
-    },
-    {
-      "date": "2026-10-28",
-      "label": "FOMC rate decision",
-      "kind": "fed"
-    },
-    {
-      "date": "2026-10-29",
-      "label": "ECB rate decision",
-      "kind": "ecb"
-    },
-    {
-      "date": "2026-10-30",
-      "label": "BoJ policy decision",
-      "kind": "boj",
-      "note": "incl. Outlook Report"
-    },
-    {
-      "date": "2026-11-06",
-      "label": "US jobs report (NFP)",
-      "kind": "jobs"
-    },
-    {
-      "date": "2026-11-10",
-      "label": "US CPI release",
-      "kind": "cpi"
-    },
-    {
-      "date": "2026-12-04",
-      "label": "US jobs report (NFP)",
-      "kind": "jobs"
-    },
     {
       "date": "2026-12-09",
       "label": "FOMC rate decision",
@@ -2013,10 +2172,11 @@
   ],
   "editorNote": null,
   "insights": {
-    "asOf": "2026-09-07T12:30:24.291Z",
+    "asOf": "2026-12-06T15:37:47.416Z",
     "items": [
-      "KOSPI +2.6% — biggest move among tracked markets",
-      "Next: ECB rate decision in 3 days (2026-09-10)"
+      "KOSPI +6.6% — biggest move among tracked markets",
+      "Crypto market cap +7.3% in 24h",
+      "Next: FOMC rate decision in 3 days (2026-12-09)"
     ]
   }
 }
