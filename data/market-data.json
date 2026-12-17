@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T17:12:14.151Z",
+    "generatedAt": "2026-12-17T12:59:10.030Z",
     "currency": "USD",
     "unit": "trillion",
     "version": 2
@@ -134,7 +134,7 @@
       "name": "Broad Money",
       "sub": "M2 — US (live) + EZ + CN + JP (curated)",
       "valueT": 103.6,
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "US M2 live via FRED (M2SL); EZ/CN/JP curated from ECB/PBoC/BoJ releases",
       "tier": 2,
       "stale": true,
@@ -174,8 +174,8 @@
       "id": "gold",
       "name": "Gold",
       "sub": "All above-ground gold × spot price",
-      "valueT": 25.658,
-      "asOf": "2026-12-16",
+      "valueT": 26.074,
+      "asOf": "2026-12-17",
       "source": "gold-api.com / WGC",
       "tier": 1,
       "stale": false,
@@ -215,8 +215,8 @@
       "id": "crypto",
       "name": "Crypto",
       "sub": "Total crypto market capitalisation",
-      "valueT": 1.6374,
-      "asOf": "2026-12-16",
+      "valueT": 1.7145,
+      "asOf": "2026-12-17",
       "source": "CoinGecko",
       "tier": 1,
       "stale": false,
@@ -260,73 +260,69 @@
     "source": "BIS, Jun 2025"
   },
   "crypto": {
-    "totalT": 1.6374,
+    "totalT": 1.7145,
     "athT": 4.27,
     "athDate": "2025-10",
-    "volume24hB": 70.67,
+    "volume24hB": 75.29,
     "btc": {
-      "capT": 0.8644,
-      "dominancePct": 52.9259,
-      "priceUsd": 42953
+      "capT": 0.918,
+      "dominancePct": 53.4268,
+      "priceUsd": 45617
     },
     "eth": {
-      "capB": 160.85,
-      "dominancePct": 9.8371,
-      "priceUsd": 1315.13
+      "capB": 176.21,
+      "dominancePct": 10.2537,
+      "priceUsd": 1440.69
     },
-    "stablecoinsB": 231.8,
+    "stablecoinsB": 231.9,
     "top5": [
       {
         "rank": 1,
         "id": "bitcoin",
         "symbol": "BTC",
         "name": "Bitcoin",
-        "priceUsd": 42953,
-        "capB": 864.4,
-        "change24hPct": -4.46
+        "priceUsd": 45617,
+        "capB": 918,
+        "change24hPct": 3.44
       },
       {
         "rank": 2,
-        "id": "tether",
-        "symbol": "USDT",
-        "name": "Tether",
-        "priceUsd": 0.998999,
-        "capB": 171.6,
-        "change24hPct": -0.02
-      },
-      {
-        "rank": 3,
         "id": "ethereum",
         "symbol": "ETH",
         "name": "Ethereum",
-        "priceUsd": 1315.13,
-        "capB": 160.9,
-        "change24hPct": -5.14
+        "priceUsd": 1440.69,
+        "capB": 176.2,
+        "change24hPct": 4.7
+      },
+      {
+        "rank": 3,
+        "id": "tether",
+        "symbol": "USDT",
+        "name": "Tether",
+        "priceUsd": 0.999118,
+        "capB": 171.6,
+        "change24hPct": 0
       },
       {
         "rank": 4,
         "id": "usd-coin",
         "symbol": "USDC",
         "name": "USDC",
-        "priceUsd": 0.99954,
-        "capB": 69,
-        "change24hPct": -0.01
+        "priceUsd": 0.999573,
+        "capB": 69.1,
+        "change24hPct": 0
       },
       {
         "rank": 5,
         "id": "binancecoin",
         "symbol": "BNB",
         "name": "BNB",
-        "priceUsd": 419.35,
-        "capB": 55.1,
-        "change24hPct": -2.88
+        "priceUsd": 436.91,
+        "capB": 57.5,
+        "change24hPct": 2.14
       }
     ],
     "sparklineData": [
-      {
-        "date": "2026-09-15",
-        "totalT": 2.6402
-      },
       {
         "date": "2026-09-16",
         "totalT": 2.5983
@@ -682,19 +678,18 @@
       {
         "date": "2026-12-16",
         "totalT": 1.6374
+      },
+      {
+        "date": "2026-12-17",
+        "totalT": 1.7145
       }
     ]
   },
   "gold": {
-    "spotUsdPerOz": 3627.46,
+    "spotUsdPerOz": 3686.36,
     "aboveGroundTonnes": 220000,
-    "impliedCapT": 25.658,
+    "impliedCapT": 26.074,
     "sparklineData": [
-      {
-        "date": "2026-09-15",
-        "spotUsdPerOz": 4282.1,
-        "impliedCapT": 30.288
-      },
       {
         "date": "2026-09-16",
         "spotUsdPerOz": 4351.9,
@@ -1139,29 +1134,34 @@
         "date": "2026-12-16",
         "spotUsdPerOz": 3627.46,
         "impliedCapT": 25.658
+      },
+      {
+        "date": "2026-12-17",
+        "spotUsdPerOz": 3686.36,
+        "impliedCapT": 26.074
       }
     ]
   },
   "deltas": {
-    "generatedAt": "2026-12-16",
+    "generatedAt": "2026-12-17",
     "day": {
       "crypto": {
-        "pct": -3.58,
-        "absT": -0.0608
+        "pct": 4.71,
+        "absT": 0.0771
       },
       "gold": {
-        "pct": -1.29,
-        "absT": -0.334
+        "pct": 1.62,
+        "absT": 0.416
       }
     },
     "month": {
       "crypto": {
-        "pct": -25.95,
-        "absT": -0.5737
+        "pct": -21.42,
+        "absT": -0.4673
       },
       "gold": {
-        "pct": -6.23,
-        "absT": -1.706
+        "pct": -4.98,
+        "absT": -1.367
       }
     }
   },
@@ -1447,7 +1447,7 @@
     ]
   },
   "topPrivateCompanies": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "source": "Live: price (Yahoo Finance) × shares outstanding (curated, reviewed quarterly)",
     "companies": [
       {
@@ -1456,7 +1456,7 @@
         "ticker": "AAPL",
         "flag": "🇺🇸",
         "sector": "Consumer Tech",
-        "capT": 4.57
+        "capT": 4.58
       },
       {
         "rank": 2,
@@ -1464,7 +1464,7 @@
         "ticker": "GOOG",
         "flag": "🇺🇸",
         "sector": "Internet",
-        "capT": 3.52
+        "capT": 3.55
       },
       {
         "rank": 3,
@@ -1472,7 +1472,7 @@
         "ticker": "MSFT",
         "flag": "🇺🇸",
         "sector": "Cloud",
-        "capT": 3.13
+        "capT": 3.12
       },
       {
         "rank": 4,
@@ -1480,7 +1480,7 @@
         "ticker": "AMZN",
         "flag": "🇺🇸",
         "sector": "E-Commerce/Cloud",
-        "capT": 2.87
+        "capT": 2.9
       },
       {
         "rank": 5,
@@ -1488,7 +1488,7 @@
         "ticker": "NVDA",
         "flag": "🇺🇸",
         "sector": "AI / Chips",
-        "capT": 2.65
+        "capT": 2.72
       },
       {
         "rank": 6,
@@ -1496,7 +1496,7 @@
         "ticker": "TSM",
         "flag": "🇹🇼",
         "sector": "Semiconductors",
-        "capT": 1.65
+        "capT": 1.67
       },
       {
         "rank": 7,
@@ -1504,7 +1504,7 @@
         "ticker": "AVGO",
         "flag": "🇺🇸",
         "sector": "Semiconductors",
-        "capT": 1.51
+        "capT": 1.52
       },
       {
         "rank": 8,
@@ -1520,7 +1520,7 @@
         "ticker": "META",
         "flag": "🇺🇸",
         "sector": "Social Media",
-        "capT": 1.37
+        "capT": 1.4
       },
       {
         "rank": 10,
@@ -2080,15 +2080,15 @@
     }
   },
   "marketPulse": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "markets": [
       {
         "id": "sp500",
         "label": "S&P 500",
         "flag": "🇺🇸",
         "region": "americas",
-        "price": 6936.1,
-        "changePct": -4.44,
+        "price": 6974.08,
+        "changePct": -3.91,
         "stale": false
       },
       {
@@ -2096,8 +2096,8 @@
         "label": "NASDAQ",
         "flag": "🇺🇸",
         "region": "americas",
-        "price": 23245.71,
-        "changePct": -3.4,
+        "price": 23448.5,
+        "changePct": -2.56,
         "stale": false
       },
       {
@@ -2105,8 +2105,8 @@
         "label": "KOSPI",
         "flag": "🇰🇷",
         "region": "asia",
-        "price": 5039.69,
-        "changePct": -4.2,
+        "price": 5153.66,
+        "changePct": -3.69,
         "stale": false
       },
       {
@@ -2114,8 +2114,8 @@
         "label": "Nikkei 225",
         "flag": "🇯🇵",
         "region": "asia",
-        "price": 58033.11,
-        "changePct": -2.98,
+        "price": 59765.96,
+        "changePct": 3.82,
         "stale": false
       },
       {
@@ -2123,8 +2123,8 @@
         "label": "Shanghai",
         "flag": "🇨🇳",
         "region": "asia",
-        "price": 3622.14,
-        "changePct": -0.84,
+        "price": 3616.04,
+        "changePct": -0.36,
         "stale": false
       },
       {
@@ -2132,8 +2132,8 @@
         "label": "DAX",
         "flag": "🇩🇪",
         "region": "emea",
-        "price": 24823.37,
-        "changePct": -4.43,
+        "price": 25126.03,
+        "changePct": -1.87,
         "stale": false
       },
       {
@@ -2141,8 +2141,8 @@
         "label": "FTSE 100",
         "flag": "🇬🇧",
         "region": "emea",
-        "price": 10496.61,
-        "changePct": -4.39,
+        "price": 10584.18,
+        "changePct": -2.69,
         "stale": false
       }
     ]
@@ -2166,11 +2166,11 @@
   ],
   "editorNote": null,
   "insights": {
-    "asOf": "2026-12-16T17:15:11.818Z",
+    "asOf": "2026-12-17T13:02:07.961Z",
     "items": [
-      "S&P 500 −4.4% — biggest move among tracked markets",
-      "Crypto market cap −3.6% in 24h",
-      "Next: ECB rate decision tomorrow (2026-12-17)"
+      "S&P 500 −3.9% — biggest move among tracked markets",
+      "Crypto market cap +4.7% in 24h",
+      "Next: ECB rate decision today (2026-12-17)"
     ]
   }
 }
